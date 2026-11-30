@@ -1,3 +1,6 @@
+msgid "Show a warning to the user, allowing approval only after additional confirmation"
+msgstr "Wyświetl ostrzeżenie użytkownikowi i zezwól na zatwierdzenie dopiero po dodatkowym potwierdzeniu"
+
 msgid ""
 msgstr ""
 "Project-Id-Version: SolutionApprovalGuard 1.0\n"
@@ -48,3 +51,30 @@ msgstr ""
 "Ostrzeżenie: Twoje rozwiązanie zostało zaakceptowane, ale aby zgłosić "
 "nierozwiązane problemy, musisz odrzucić rozwiązanie lub otworzyć nowe "
 "zgłoszenie."
+
+msgid "Approval with a comment is allowed immediately. A warning is displayed after submission to explain that pending issues should be reported by refusing the solution or opening a new ticket. No additional confirmation is requested and approval is not blocked."
+msgstr "Zatwierdzenie z komentarzem jest dozwolone natychmiast. Po przesłaniu zostanie wyświetlone ostrzeżenie wyjaśniające, że nierozstrzygnięte problemy należy zgłosić poprzez odmowę rozwiązania lub otwarcie nowego zgłoszenia. Nie jest wymagane żadne dodatkowe potwierdzenie, a zatwierdzenie nie jest blokowane."
+
+msgid "Approval is blocked on the server when the comment contains text. To approve, the user must clear the comment; if the problem persists, they should refuse the solution instead. Empty HTML tags and spaces alone are not considered a comment."
+msgstr "Zatwierdzenie jest blokowane na serwerze, gdy komentarz zawiera tekst. Aby zatwierdzić, użytkownik musi wyczyścić komentarz; jeśli problem będzie się powtarzał, powinni zamiast tego odmówić rozwiązania. Same puste znaczniki HTML i spacje nie są uznawane za komentarz."
+
+msgid "When the user approves a solution with a comment, a confirmation dialog is displayed before submission. Approve anyway continues the approval with the comment. Cancel, Escape or closing the dialog keeps the comment without submitting the approval. If the problem persists, the user should cancel and refuse the solution instead. Empty comments do not require additional confirmation."
+msgstr "Gdy użytkownik zatwierdzi rozwiązanie za pomocą komentarza, przed przesłaniem wyświetli się okno dialogowe z potwierdzeniem. Zatwierdź mimo to kontynuuje zatwierdzanie za pomocą komentarza. Anuluj, Wyjdź lub zamknięcie okna dialogowego powoduje zachowanie komentarza bez zatwierdzenia. Jeśli problem będzie się powtarzał, użytkownik powinien zamiast tego anulować i odrzucić rozwiązanie. Puste komentarze nie wymagają dodatkowego potwierdzenia."
+
+msgid "Confirm approval with a comment"
+msgstr "Potwierdź akceptację komentarzem"
+
+msgid "You are about to approve the solution while leaving a comment."
+msgstr "Zaraz zatwierdzisz rozwiązanie, zostawiając komentarz."
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "Ten komentarz nie będzie traktowany jako sprawa oczekująca: zgłoszenie zostanie zamknięte tak, jakby rozwiązanie całkowicie rozwiązało problem."
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "Jeśli coś jest nadal nie tak, kliknij Anuluj i zamiast tego użyj opcji „Odrzuć”."
+
+msgid "Approve anyway"
+msgstr "Zatwierdź mimo to"
+
+msgid "Cancel"
+msgstr "Anulować"

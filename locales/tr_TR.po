@@ -1,3 +1,6 @@
+msgid "Show a warning to the user, allowing approval only after additional confirmation"
+msgstr "Kullanıcıya bir uyarı göster ve yalnızca ek onaydan sonra onaylamaya izin ver"
+
 msgid ""
 msgstr ""
 "Project-Id-Version: SolutionApprovalGuard 1.0\n"
@@ -47,3 +50,30 @@ msgid ""
 msgstr ""
 "Uyarı: Çözümünüz onaylandı, ancak bekleyen sorunları bildirmek için çözümü "
 "reddetmeli veya yeni bir talep açmalısınız."
+
+msgid "Approval with a comment is allowed immediately. A warning is displayed after submission to explain that pending issues should be reported by refusing the solution or opening a new ticket. No additional confirmation is requested and approval is not blocked."
+msgstr "Yorumla onaya hemen izin verilir. Gönderimin ardından, bekleyen sorunların çözümün reddedilmesi veya yeni bir destek talebi açılması yoluyla bildirilmesi gerektiğini açıklayan bir uyarı görüntülenir. Ek bir onay istenmez ve onay engellenmez."
+
+msgid "Approval is blocked on the server when the comment contains text. To approve, the user must clear the comment; if the problem persists, they should refuse the solution instead. Empty HTML tags and spaces alone are not considered a comment."
+msgstr "Yorum metin içerdiğinde onay sunucuda engellenir. Onaylamak için kullanıcının yorumu temizlemesi gerekir; sorun devam ederse çözümü reddetmelidirler. Boş HTML etiketleri ve boşluklar tek başına yorum olarak kabul edilmez."
+
+msgid "When the user approves a solution with a comment, a confirmation dialog is displayed before submission. Approve anyway continues the approval with the comment. Cancel, Escape or closing the dialog keeps the comment without submitting the approval. If the problem persists, the user should cancel and refuse the solution instead. Empty comments do not require additional confirmation."
+msgstr "Kullanıcı bir çözümü yorumla onayladığında gönderimden önce bir onay iletişim kutusu görüntülenir. Yine de onayla, yorumla onaylamaya devam eder. İptal et, Kaçış veya iletişim kutusunu kapatmak, onayı göndermeden yorumu tutar. Sorun devam ederse kullanıcının çözümü iptal etmesi ve reddetmesi gerekir. Boş yorumlar ek onay gerektirmez."
+
+msgid "Confirm approval with a comment"
+msgstr "Bir yorumla onayı onaylayın"
+
+msgid "You are about to approve the solution while leaving a comment."
+msgstr "Yorum bırakırken çözümü onaylamak üzeresiniz."
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "Bu yorum, bekleyen bir sorun olarak değerlendirilmeyecektir: çözüm sorunu tamamen çözmüş gibi bilet kapatılacaktır."
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "Hala bir sorun varsa İptal'e tıklayın ve bunun yerine \"Reddet\" seçeneğini kullanın."
+
+msgid "Approve anyway"
+msgstr "Yine de onayla"
+
+msgid "Cancel"
+msgstr "İptal etmek"
