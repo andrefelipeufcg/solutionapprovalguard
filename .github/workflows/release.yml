@@ -72,7 +72,6 @@ jobs:
             --exclude='.git' \
             --exclude='.github' \
             --exclude='.gitignore' \
-            --exclude='docs' \
             --exclude='tests' \
             --exclude='composer.lock' \
             --exclude='.phpunit.result.cache' \
@@ -81,9 +80,21 @@ jobs:
           cd /tmp/build
           zip -r "${GITHUB_WORKSPACE}/glpi-solutionapprovalguard-${TAG}.zip" ${PLUGIN_NAME}/
 
+      - name: Generate and filter release notes
+        id: release_notes
+        run: |
+          TAG="v${{ steps.version.outputs.tag }}"
+
+          # Generate default notes and remove automated version-bump entries.
+          NOTES=$(gh api repos/${{ github.repository }}/releases/generate-notes -f tag_name="${TAG}" --jq .body)
+          FILTERED_NOTES=$(echo "$NOTES" | sed -E '/\*\s*chore:\s*auto-bump version to/d')
+          echo "$FILTERED_NOTES" > "${GITHUB_WORKSPACE}/RELEASE_NOTES.md"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           name: ${{ steps.version.outputs.tag }}
           files: glpi-solutionapprovalguard-v${{ steps.version.outputs.tag }}.zip
-          generate_release_notes: true
+          body_path: RELEASE_NOTES.md
