@@ -60,3 +60,21 @@ msgid ""
 msgstr ""
 "Warnung: Ihre Lösung wurde genehmigt, aber um ausstehende Probleme zu "
 "melden, müssen Sie die Lösung ablehnen oder ein neues Ticket eröffnen."
+
+msgid "Confirm approval with a comment"
+msgstr "Bestätigen Sie die Freigabe mit einem Kommentar"
+
+msgid "You are about to approve the solution while leaving a comment."
+msgstr "Sie sind dabei, die Lösung zu genehmigen, während Sie einen Kommentar hinterlassen."
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "Dieser Kommentar wird nicht als ausstehendes Problem behandelt: Das Ticket wird geschlossen, als ob die Lösung das Problem vollständig gelöst hätte."
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "Wenn immer noch etwas nicht stimmt, klicken Sie auf „Abbrechen“ und verwenden Sie stattdessen „Ablehnen“."
+
+msgid "Approve anyway"
+msgstr "Trotzdem genehmigen"
+
+msgid "Cancel"
+msgstr "Stornieren"

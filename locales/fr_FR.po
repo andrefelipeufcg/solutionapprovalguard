@@ -75,3 +75,9 @@ msgstr ""
 "Avertissement : Votre solution a été approuvée, mais pour signaler des "
 "problèmes en attente, vous devez refuser la solution ou ouvrir un nouveau "
 "ticket."
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "Ce commentaire ne sera pas traité comme un problème en suspens : le ticket sera clôturé comme si la solution avait entièrement résolu le problème."
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "Si quelque chose ne va toujours pas, cliquez sur Annuler et utilisez plutôt « Refuser »."

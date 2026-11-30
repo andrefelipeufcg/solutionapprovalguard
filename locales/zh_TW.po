@@ -55,3 +55,21 @@ msgstr "當評論包含文字時，伺服器上會阻止批准。要批准，用
 
 msgid "When the user approves a solution with a comment, a confirmation dialog is displayed before submission. Approve anyway continues the approval with the comment. Cancel, Escape or closing the dialog keeps the comment without submitting the approval. If the problem persists, the user should cancel and refuse the solution instead. Empty comments do not require additional confirmation."
 msgstr "當使用者透過評論批准解決方案時，在提交之前會顯示確認對話方塊。無論如何都要批准繼續批准評論。取消、退出或關閉對話方塊會保留註解而不提交批准。如果問題仍然存在，用戶應該取消並拒絕解決方案。空註釋不需要額外確認。"
+
+msgid "Confirm approval with a comment"
+msgstr "透過評論確認批准"
+
+msgid "You are about to approve the solution while leaving a comment."
+msgstr "您將在留下評論的同時批准該解決方案。"
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "此評論不會被視為待決問題：票證將被關閉，就好像解決方案已完全解決問題一樣。"
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "如果仍然有問題，請按一下取消並使用「拒絕」。"
+
+msgid "Approve anyway"
+msgstr "無論如何都要批准"
+
+msgid "Cancel"
+msgstr "取消"

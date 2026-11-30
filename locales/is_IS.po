@@ -59,3 +59,21 @@ msgstr "Lokað er fyrir samþykki á þjóninum þegar athugasemdin inniheldur t
 
 msgid "When the user approves a solution with a comment, a confirmation dialog is displayed before submission. Approve anyway continues the approval with the comment. Cancel, Escape or closing the dialog keeps the comment without submitting the approval. If the problem persists, the user should cancel and refuse the solution instead. Empty comments do not require additional confirmation."
 msgstr "Þegar notandi samþykkir lausn með athugasemd birtist staðfestingargluggi fyrir sendingu. Samþykkja samt heldur samþykkinu áfram með athugasemdinni. Hætta við, flýja eða loka glugganum heldur athugasemdinni án þess að senda inn samþykki. Ef vandamálið er viðvarandi ætti notandinn að hætta við og hafna lausninni í staðinn. Tómar athugasemdir þurfa ekki frekari staðfestingu."
+
+msgid "Confirm approval with a comment"
+msgstr "Staðfestu samþykki með athugasemd"
+
+msgid "You are about to approve the solution while leaving a comment."
+msgstr "Þú ert að fara að samþykkja lausnina á meðan þú skilur eftir athugasemd."
+
+msgid "This comment will not be treated as a pending issue: the ticket will be closed as if the solution had fully solved the problem."
+msgstr "Þessi athugasemd verður ekki meðhöndluð sem óafgreidd mál: miðanum verður lokað eins og lausnin hafi leyst vandann að fullu."
+
+msgid "If something is still wrong, click Cancel and use \"Refuse\" instead."
+msgstr "Ef eitthvað er enn að, smelltu á Hætta við og notaðu \"Neita\" í staðinn."
+
+msgid "Approve anyway"
+msgstr "Samþykkja samt"
+
+msgid "Cancel"
+msgstr "Hætta við"
